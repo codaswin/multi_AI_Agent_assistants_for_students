@@ -1,0 +1,31 @@
+# backend/requirements.txt
+
+# Web & API
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+
+# AI & Orchestration
+crewai>=0.28.0
+langchain>=0.1.13
+langchain-community>=0.0.29
+langchain-openai>=0.1.1
+openai>=1.14.0
+crewai-tools>=0.1.6
+
+# Vector Database & Text Processing
+faiss-cpu>=1.8.0
+tiktoken>=0.6.0
+pypdf>=4.0.0
+beautifulsoup4>=4.12.3
+
+# Utilities
+python-dotenv>=1.0.1
+python-multipart>=0.0.9
+
+# Web Search & API Services
+duckduckgo-search>=5.2.1
+google-api-python-client>=2.122.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0

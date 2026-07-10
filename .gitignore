@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments & Secrets
+.env
+.env.example
+backend/core/credentials/*.json
+
+# Application data & Local RAG Vector stores
+backend/rag/index/
+app_execution.log
+
+# Node dependencies
+node_modules/
+dist/
+.eslintcache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+backend/app/memory/
+backend/app/storage/
+*.arrow
